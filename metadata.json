@@ -1,0 +1,6 @@
+{
+  "name": "StarSerpent.io",
+  "description": "Fly, grow, absorb energy stars, and conquer the sky leaderboard in this addictive cosmic serpent IO arena!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
